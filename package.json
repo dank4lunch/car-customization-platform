@@ -1,12 +1,30 @@
 {
-  "name": "za-etc-website",
+  "name": "za-etc-jewelry-website",
   "version": "1.0.0",
-  "private": true,
+  "description": "South African artisan jewelry website celebrating diversity through contemporary design",
+  "private": false,
   "type": "module",
+  "keywords": [
+    "south-africa",
+    "jewelry",
+    "artisan",
+    "handcrafted",
+    "cultural-heritage",
+    "react",
+    "ecommerce",
+    "responsive-design"
+  ],
+  "author": "ZA Etc",
+  "homepage": "https://zaetc.co.za",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dank4lunch/za-jewelry.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0"
   },
   "dependencies": {
     "react": "^18.2.0",
@@ -18,5 +36,8 @@
     "@types/react-dom": "^18.2.22",
     "@vitejs/plugin-react": "^4.2.1",
     "vite": "^5.2.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
   }
 }
